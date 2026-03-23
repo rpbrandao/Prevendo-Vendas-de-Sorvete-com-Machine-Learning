@@ -1,0 +1,10 @@
+{
+  "feature_names": [
+    "temperatura",
+    "fim_de_semana",
+    "chuva",
+    "temp2",
+    "temp_x_fds"
+  ],
+  "melhor_modelo": "Ridge(alpha=10)"
+}

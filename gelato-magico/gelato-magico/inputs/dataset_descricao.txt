@@ -1,0 +1,31 @@
+## Gelato Mágico — Descrição do Dataset
+
+### Contexto
+A sorveteria Gelato Mágico coleta diariamente a temperatura máxima (°C) e o número de
+sorvetes vendidos. Os dados foram coletados ao longo de 12 meses em uma cidade litorânea,
+incluindo variações sazonais de verão, outono, inverno e primavera.
+
+### Hipótese principal
+Existe uma correlação positiva e forte entre a temperatura do dia e a quantidade de
+sorvetes vendidos. À medida que a temperatura aumenta, a demanda por sorvete cresce
+de forma aproximadamente linear.
+
+### Variáveis
+- temperatura_celsius (float): Temperatura máxima do dia, entre 10°C e 42°C
+- vendas (int):  Número de sorvetes vendidos naquele dia, entre 30 e 550 unidades
+
+### Observações do proprietário
+- Dias com temperatura abaixo de 20°C: vendas muito baixas (~50-100 unidades)
+- Dias entre 25°C e 30°C: volume médio (~200-300 unidades)
+- Dias acima de 35°C: pico de vendas (~450-550 unidades)
+- Feriados e fins de semana aumentam as vendas em ~15% independente da temperatura
+- Chuva reduz as vendas em ~20%, mesmo em dias quentes
+
+### Objetivo do modelo
+Prever o número de vendas do dia seguinte com base na previsão de temperatura,
+permitindo ao proprietário planejar a produção com antecedência e evitar desperdícios.
+
+### Métricas de sucesso
+- MAE (Mean Absolute Error) < 25 unidades
+- R² Score > 0.90
+- RMSE (Root Mean Squared Error) < 35 unidades
